@@ -2,4 +2,4 @@ This repository is to accompany our 2014 Oikos paper, "Complexity is costly: a m
 
 We're still working on permission to be able to post the bird and mammal data. Some of that data was assembled as part of a working group, and there's a number of analyses / papers that are still being worked on related to that effort (including several graduate students and post-docs). 
 
-The data that is posted are time series on marine fish productivity, biomass (adult SSB - not a focus of our paper), and salmon data.  
+The data that is posted are time series on marine fish productivity, biomass (adult SSB - not a focus of our paper), and salmon data. The time series, and metadata (trophic level, size, etc. are included).
