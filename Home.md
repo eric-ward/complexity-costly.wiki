@@ -1,0 +1,5 @@
+Thanks for the interest. This repository is to accompany our 2014 Oikos paper, "Complexity is costly: a meta-analysis of parametric and non-parametric methods for short-term population forecasting". 
+
+I'm still working on permission to be able to post the bird and mammal data. Some of that data was assembled as part of a working group, and there's a number of analyses / papers that are still being worked on related to that effort (including several graduate students and post-docs). 
+
+The data that is posted are time series on marine fish productivity, biomass (adult SSB - not a focus of our paper), and salmon data.  
